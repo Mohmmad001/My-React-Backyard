@@ -1,0 +1,51 @@
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  width: 500px;
+  height: min-content;
+  gap: 18px;
+}
+
+form .title {
+  text-align: center;
+  font-size: 26px;
+}
+
+form div {
+  display: flex;
+  flex-direction: column;
+  width: 85%;
+}
+
+form input {
+  background-color: #e0e0e0;
+  border: none;
+  height: 24px;
+}
+
+form button {
+  background-color: purple;
+  color: white;
+  border: none;
+  height: 30px;
+  border-radius: 30px;
+  width: 85%;
+  margin-bottom: 5px;
+}
+
+form select {
+  background-color: #e0e0e0;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}
+
+.correct {
+  color: green;
+  text-align: center;
+}
